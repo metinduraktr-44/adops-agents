@@ -1096,3 +1096,4 @@
 {"ts_start":"2026-12-01T00:16:14Z","ts_end":"2026-12-01T00:16:15Z","islem":"nightly","denetim":"RUN"}
 {"ts": "2026-12-01T01:16:28Z", "op": "holding-arastirma", "day": "2026-12-01", "focus": ["holdco-cto", "holdco-cdo", "adops-agents-lead"], "ulke": ["NL", "TR"], "outputs": ["arsiv/holding/2026-12-01.md", "data/holding_kaynaklar.json"], "validation": "GECTI", "chain": "prev=2026-11-30.md"}
 {"ts": "2026-12-01T04:38:40Z", "op": "gunluk-operasyon", "onduty": ["prd", "fin", "leg"], "outputs": ["gundem/2026-12-01-standup.md", "makaleler/2026-12-01-retail-media-tr-landscape.md", "IS_LISTESI.md"], "validation": "GECTI", "chain": "prev-run-read=BILGI_TABANI.md"}
+{"ts": "2026-12-01T06:06:55Z", "op": "arastirma-dongusu", "month": "2026-12", "focus": ["ret", "seo", "cro", "ana"], "outputs": ["arsiv/2026-12-arastirma.md", "data/kaynaklar.json", "docs/ARASTIRMA-TAKVIMI.md"], "validation": "GECTI", "chain": "prev=2026-11-arastirma.md"}
