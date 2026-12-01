@@ -1688,3 +1688,5 @@ Sistem "öğrenmesi" burada birikir. Her gecelik döngü yeni başlık ekler; bi
 
 - [2026-11-30T04:35:00Z] gunluk-operasyon: standup+makale üretildi; nöbet prt/prd/fin; konu capi-signal-health.
 - [2026-11-30T06:30:14Z] liderlik-sync: tutanak toplantilar/2026-11-30-liderlik.md; açık P0=8, gelir aksiyonu=19.
+## 2026-12-01T00:16:15Z — nightly run
+- Ran read->distill->produce->validate->stamp. Generation: off.
