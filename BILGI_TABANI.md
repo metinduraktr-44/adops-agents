@@ -1693,3 +1693,4 @@ Sistem "öğrenmesi" burada birikir. Her gecelik döngü yeni başlık ekler; bi
 
 - [2026-12-01T04:38:40Z] gunluk-operasyon: standup+makale üretildi; nöbet prd/fin/leg; konu retail-media-tr-landscape.
 - [2026-12-01T06:06:55Z] arastirma-dongusu: 2026-12 odak ret/seo/cro/ana; kaynaklar.json güncellendi; önceki arşiv=2026-11-arastirma.md.
+- [2026-12-01T06:15:01Z] kurul: tutanak toplantilar/2026-12-01-kurul.md; açık P0=8, gelir aksiyonu=19.
