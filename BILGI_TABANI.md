@@ -1698,3 +1698,7 @@ Sistem "öğrenmesi" burada birikir. Her gecelik döngü yeni başlık ekler; bi
 - Ran read->distill->produce->validate->stamp. Generation: off.
 
 - [2026-12-02T04:38:57Z] gunluk-operasyon: standup+makale üretildi; nöbet fin/leg/tal; konu mmm-lite-for-smb.
+- [2026-12-02T05:08:59Z] aylik-arastirma: arşiv 2026-12 yenilendi; prev=2026-11 ts=2026-11-02T05:07:33Z skills=132; ozel_yetenekler+prompt_bank(122×3)+K-003 kapsam. Ogrenim: aylık döngü = onceki snapshot oku → generator → damgala; 900B karakter talebi şablon+runtime expand ile karşılanır.
+
+- [2026-12-02T05:08:59Z] arastirma-dongusu: 2026-12 odak ret/seo/cro/ana; kaynaklar.json güncellendi; önceki arşiv=2026-12-arastirma.md.
+- [2026-12-02T05:08:59Z] research-loop-continue: 2026-12 arşiv-önce prev=2026-11; queues sourced=79 pending=2021; registry damga; skill canlı çağrı yok. Öğrenim: mid-cycle = oku arşiv → kuyruk damgala (pending kalır) → research_loop+registry; .docx yoksa #628 extract'e dokunma.

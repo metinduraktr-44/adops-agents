@@ -1,5 +1,5 @@
 {
-  "ts": "2026-11-27T10:19:51Z",
+  "ts": "2026-12-02T05:08:59Z",
   "policy": "No invented people. Slots 1..n filled from rol_modelleri; remaining slots are search queries for monthly refresh.",
   "disciplines": {
     "prg": {
@@ -14830,12 +14830,12 @@
     }
   },
   "last_loop": {
-    "ts": "2026-11-27T10:19:51Z",
-    "ym": "2026-11",
+    "ts": "2026-12-02T05:08:59Z",
+    "ym": "2026-12",
     "op": "research-loop-continue",
     "prior": {
-      "path": "data/arsiv/2026-10/snapshot.json",
-      "ts": "2026-10-02T10:52:12Z",
+      "path": "data/arsiv/2026-11/snapshot.json",
+      "ts": "2026-11-02T05:07:33Z",
       "skills_count": 132
     },
     "sourced_total": 79,
