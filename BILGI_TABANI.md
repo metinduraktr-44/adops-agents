@@ -1696,3 +1696,5 @@ Sistem "öğrenmesi" burada birikir. Her gecelik döngü yeni başlık ekler; bi
 - [2026-12-01T06:15:01Z] kurul: tutanak toplantilar/2026-12-01-kurul.md; açık P0=8, gelir aksiyonu=19.
 ## 2026-12-02T00:14:24Z — nightly run
 - Ran read->distill->produce->validate->stamp. Generation: off.
+
+- [2026-12-02T04:38:57Z] gunluk-operasyon: standup+makale üretildi; nöbet fin/leg/tal; konu mmm-lite-for-smb.
