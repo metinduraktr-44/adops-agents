@@ -1705,3 +1705,5 @@ Sistem "öğrenmesi" burada birikir. Her gecelik döngü yeni başlık ekler; bi
 
 ## 2026-12-03T00:17:03Z — nightly run
 - Ran read->distill->produce->validate->stamp. Generation: off.
+
+- [2026-12-03T04:39:30Z] gunluk-operasyon: standup+makale üretildi; nöbet leg/tal/inf; konu creative-fatigue-signals.
