@@ -1702,3 +1702,6 @@ Sistem "öğrenmesi" burada birikir. Her gecelik döngü yeni başlık ekler; bi
 
 - [2026-12-02T05:08:59Z] arastirma-dongusu: 2026-12 odak ret/seo/cro/ana; kaynaklar.json güncellendi; önceki arşiv=2026-12-arastirma.md.
 - [2026-12-02T05:08:59Z] research-loop-continue: 2026-12 arşiv-önce prev=2026-11; queues sourced=79 pending=2021; registry damga; skill canlı çağrı yok. Öğrenim: mid-cycle = oku arşiv → kuyruk damgala (pending kalır) → research_loop+registry; .docx yoksa #628 extract'e dokunma.
+
+## 2026-12-03T00:17:03Z — nightly run
+- Ran read->distill->produce->validate->stamp. Generation: off.
