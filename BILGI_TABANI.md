@@ -1717,3 +1717,5 @@ Sistem "öğrenmesi" burada birikir. Her gecelik döngü yeni başlık ekler; bi
 - [2026-12-05T04:31:12Z] gunluk-operasyon: standup+makale üretildi; nöbet inf/prg/sea; konu claude-code-agents-for-adops.
 ## 2026-12-06T00:12:10Z — nightly run
 - Ran read->distill->produce->validate->stamp. Generation: off.
+
+- [2026-12-06T04:31:40Z] gunluk-operasyon: standup+makale üretildi; nöbet prg/sea/soc; konu dco-feed-architecture.
