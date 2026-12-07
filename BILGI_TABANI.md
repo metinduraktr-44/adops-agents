@@ -1723,3 +1723,4 @@ Sistem "öğrenmesi" burada birikir. Her gecelik döngü yeni başlık ekler; bi
 - Ran read->distill->produce->validate->stamp. Generation: off.
 
 - [2026-12-07T04:34:19Z] gunluk-operasyon: standup+makale üretildi; nöbet sea/soc/mob; konu incrementality-geo-holdouts.
+- [2026-12-07T06:30:05Z] liderlik-sync: tutanak toplantilar/2026-12-07-liderlik.md; açık P0=8, gelir aksiyonu=19.
