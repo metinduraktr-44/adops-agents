@@ -1719,3 +1719,5 @@ Sistem "öğrenmesi" burada birikir. Her gecelik döngü yeni başlık ekler; bi
 - Ran read->distill->produce->validate->stamp. Generation: off.
 
 - [2026-12-06T04:31:40Z] gunluk-operasyon: standup+makale üretildi; nöbet prg/sea/soc; konu dco-feed-architecture.
+## 2026-12-07T00:12:13Z — nightly run
+- Ran read->distill->produce->validate->stamp. Generation: off.
