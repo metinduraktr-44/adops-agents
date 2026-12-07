@@ -1117,3 +1117,4 @@
 {"ts": "2026-12-06T01:01:36Z", "op": "holding-arastirma", "day": "2026-12-06", "focus": ["adops-agents-lead", "permergrowth-lead", "vizatrack-lead"], "ulke": ["AE", "NL"], "outputs": ["arsiv/holding/2026-12-06.md", "data/holding_kaynaklar.json"], "validation": "GECTI", "chain": "prev=2026-12-05.md"}
 {"ts": "2026-12-06T04:31:40Z", "op": "gunluk-operasyon", "onduty": ["prg", "sea", "soc"], "outputs": ["gundem/2026-12-06-standup.md", "makaleler/2026-12-06-dco-feed-architecture.md", "IS_LISTESI.md"], "validation": "GECTI", "chain": "prev-run-read=BILGI_TABANI.md"}
 {"ts_start":"2026-12-07T00:12:11Z","ts_end":"2026-12-07T00:12:13Z","islem":"nightly","denetim":"RUN"}
+{"ts": "2026-12-07T01:01:40Z", "op": "holding-arastirma", "day": "2026-12-07", "focus": ["movea-lead", "cigkoftem-lead", "hukuk-lead"], "ulke": ["NL", "TR"], "outputs": ["arsiv/holding/2026-12-07.md", "data/holding_kaynaklar.json"], "validation": "GECTI", "chain": "prev=2026-12-06.md"}
