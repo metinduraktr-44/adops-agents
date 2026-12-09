@@ -1125,3 +1125,4 @@
 {"ts": "2026-12-08T04:31:11Z", "op": "gunluk-operasyon", "onduty": ["soc", "mob", "ret"], "outputs": ["gundem/2026-12-08-standup.md", "makaleler/2026-12-08-sa360-bid-strategy-selection.md", "IS_LISTESI.md"], "validation": "GECTI", "chain": "prev-run-read=BILGI_TABANI.md"}
 {"ts_start":"2026-12-09T00:11:54Z","ts_end":"2026-12-09T00:11:56Z","islem":"nightly","denetim":"RUN"}
 {"ts": "2026-12-09T01:01:55Z", "op": "holding-arastirma", "day": "2026-12-09", "focus": ["holdco-cfo", "holdco-clo", "holdco-cto"], "ulke": ["DE", "GB"], "outputs": ["arsiv/holding/2026-12-09.md", "data/holding_kaynaklar.json"], "validation": "GECTI", "chain": "prev=2026-12-08.md"}
+{"ts": "2026-12-09T04:36:47Z", "op": "gunluk-operasyon", "onduty": ["mob", "ret", "seo"], "outputs": ["gundem/2026-12-09-standup.md", "makaleler/2026-12-09-amazon-acos-tacos-playbook.md", "IS_LISTESI.md"], "validation": "GECTI", "chain": "prev-run-read=BILGI_TABANI.md"}

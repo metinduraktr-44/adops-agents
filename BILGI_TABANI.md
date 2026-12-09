@@ -1730,3 +1730,5 @@ Sistem "öğrenmesi" burada birikir. Her gecelik döngü yeni başlık ekler; bi
 - [2026-12-08T04:31:11Z] gunluk-operasyon: standup+makale üretildi; nöbet soc/mob/ret; konu sa360-bid-strategy-selection.
 ## 2026-12-09T00:11:56Z — nightly run
 - Ran read->distill->produce->validate->stamp. Generation: off.
+
+- [2026-12-09T04:36:47Z] gunluk-operasyon: standup+makale üretildi; nöbet mob/ret/seo; konu amazon-acos-tacos-playbook.
