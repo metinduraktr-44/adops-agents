@@ -1734,3 +1734,5 @@ Sistem "öğrenmesi" burada birikir. Her gecelik döngü yeni başlık ekler; bi
 - [2026-12-09T04:36:47Z] gunluk-operasyon: standup+makale üretildi; nöbet mob/ret/seo; konu amazon-acos-tacos-playbook.
 ## 2026-12-10T00:13:27Z — nightly run
 - Ran read->distill->produce->validate->stamp. Generation: off.
+
+- [2026-12-10T04:37:10Z] gunluk-operasyon: standup+makale üretildi; nöbet ret/seo/cro; konu agency-ai-org-design.
