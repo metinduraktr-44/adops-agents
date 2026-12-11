@@ -20,5 +20,5 @@
 
 ## Later (phased)
 
-- [ ] Monthly registry rebuild: `python3 scripts/build_skill_agency_registry.py` — no live invoke
+- [ ] Monthly registry rebuild: `python3 scripts/build_skill_agency_registry.py` — no live invoke; **non-destructive** (merges `adops_fit_sidecar` / `adops_fit_ts` / `master_prompt`; re-appends AdOps MD fragment). Fit rows stay in `data/plugin_agency_adops_fit.json`.
 - [ ] Optional: map new Cursor marketplace plugins into sidecar `adops_fit` only

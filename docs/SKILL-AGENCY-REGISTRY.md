@@ -91,17 +91,20 @@ Her skill ailesi mini LLM ajansı: EVP→Analyst + günlük/haftalık/aylık dö
 ## 7/24 döngü
 1. Daily: family standup satırı → gundem/
 2. Weekly: C-owner sync
-3. Monthly: `scripts/monthly_research_refresh.py` + bu registry yeniden üretim
+3. Monthly: `scripts/monthly_research_refresh.py` + bu registry yeniden üretim (sidecar pointers preserved)
 4. Her öğrenim: BILGI_TABANI append + arşiv damgası
 
-## AdOps fit (this product — 2026-12-11)
+## AdOps fit (this product — sidecar, rebuild-safe)
 
 This repo is **not** a web app. Live 900-skill runs are refused.
+Rebuild (`scripts/build_skill_agency_registry.py`) **must** re-append this fragment and **must not** drop `_meta` sidecar pointers.
 
 - Operator prompt: `docs/PLUGIN-AGENCY-MASTER-PROMPT.md`
 - Routing table: `docs/PLUGIN-AGENCY-ROUTING.md`
 - Sidecar (`use`/`docs`/`skip` per family): `data/plugin_agency_adops_fit.json`
+- Lookup order: `.cursor/skills/<name>` → sidecar `in_repo_skill_families` → `data/skill_agency_registry.json`
 - In-repo skills: **42** under `.cursor/skills/` (router + Canva + Security + LATOS)
+- Canva briefs / `CONTEXT_BRIEF` → family **creative-canva**, not `design-figma`
 
 ## 🚩
 - Skill'i 'çalıştır' = ilgili skill dosyasını oku + MCP auth varsa çağır; yoksa red-flag.

@@ -328,6 +328,73 @@ MCP_CATALOG = {
 }
 
 
+ADOPS_META_KEYS = ("adops_fit_sidecar", "adops_fit_ts", "master_prompt")
+ADOPS_SIDECAR = ROOT / "data" / "plugin_agency_adops_fit.json"
+ADOPS_FRAGMENT = ROOT / "docs" / "fragments" / "skill-agency-registry-adops.md"
+ADOPS_DEFAULTS = {
+    "adops_fit_sidecar": "data/plugin_agency_adops_fit.json",
+    "master_prompt": "docs/PLUGIN-AGENCY-MASTER-PROMPT.md",
+}
+
+
+def load_existing_registry_meta(path: Path) -> dict:
+    """Read `_meta` from an existing registry. Empty dict if missing/corrupt."""
+    if not path.is_file():
+        return {}
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return {}
+    meta = data.get("_meta")
+    return meta if isinstance(meta, dict) else {}
+
+
+def sidecar_fit_ts() -> str | None:
+    if not ADOPS_SIDECAR.is_file():
+        return None
+    try:
+        data = json.loads(ADOPS_SIDECAR.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return None
+    ts = (data.get("_meta") or {}).get("ts")
+    return str(ts) if ts else None
+
+
+def merge_adops_meta(meta: dict, registry_path: Path) -> dict:
+    """Keep AdOps sidecar pointers across full registry rewrites.
+
+    Rebuild is non-destructive for these keys: they live on the sidecar JSON
+    and are copied back onto `_meta` so monthly jobs do not wipe fit links.
+    """
+    existing = load_existing_registry_meta(registry_path)
+    out = dict(meta)
+    for key in ADOPS_META_KEYS:
+        if key in existing and existing[key]:
+            out[key] = existing[key]
+        elif key in ADOPS_DEFAULTS:
+            out[key] = ADOPS_DEFAULTS[key]
+    if ADOPS_SIDECAR.is_file():
+        out["adops_fit_sidecar"] = ADOPS_DEFAULTS["adops_fit_sidecar"]
+        fit_ts = sidecar_fit_ts()
+        if fit_ts:
+            out["adops_fit_ts"] = fit_ts
+        elif not out.get("adops_fit_ts"):
+            out["adops_fit_ts"] = existing.get("adops_fit_ts") or TS
+        out["master_prompt"] = ADOPS_DEFAULTS["master_prompt"]
+    return out
+
+
+def adops_md_fragment() -> str:
+    """AdOps section for regenerated markdown (never omit on rebuild)."""
+    if ADOPS_FRAGMENT.is_file():
+        return ADOPS_FRAGMENT.read_text(encoding="utf-8").rstrip() + "\n"
+    return (
+        "## AdOps fit (this product — sidecar, rebuild-safe)\n\n"
+        "- Sidecar: `data/plugin_agency_adops_fit.json`\n"
+        "- Prompt: `docs/PLUGIN-AGENCY-MASTER-PROMPT.md`\n"
+    )
+
+
 def classify(skill: str) -> tuple:
     for pat, fid, fname, dept, owner, mcp, fit in FAMILY_RULES:
         if re.search(pat, skill):
@@ -411,6 +478,7 @@ def main() -> None:
     }
 
     out_json = ROOT / "data" / "skill_agency_registry.json"
+    payload["_meta"] = merge_adops_meta(payload["_meta"], out_json)
     out_json.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
     # Markdown index
@@ -441,14 +509,18 @@ def main() -> None:
         "## 7/24 döngü",
         "1. Daily: family standup satırı → gundem/",
         "2. Weekly: C-owner sync",
-        "3. Monthly: `scripts/monthly_research_refresh.py` + bu registry yeniden üretim",
+        "3. Monthly: `scripts/monthly_research_refresh.py` + bu registry yeniden üretim (sidecar pointers preserved)",
         "4. Her öğrenim: BILGI_TABANI append + arşiv damgası",
         "",
-        "## 🚩",
-        "- Skill'i 'çalıştır' = ilgili skill dosyasını oku + MCP auth varsa çağır; yoksa red-flag.",
-        "- Top-100 kişi / 900M+ karakter prompt üretilmez (K-003).",
     ]
-    (ROOT / "docs" / "SKILL-AGENCY-REGISTRY.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    md = "\n".join(lines) + "\n" + adops_md_fragment()
+    md += (
+        "\n## 🚩\n"
+        "- Skill'i 'çalıştır' = ilgili skill dosyasını oku + MCP auth varsa çağır; yoksa red-flag.\n"
+        "- Top-100 kişi / 900M+ karakter prompt üretilmez (K-003).\n"
+        "- 🚩 900 skills live = refuse · family route only.\n"
+    )
+    (ROOT / "docs" / "SKILL-AGENCY-REGISTRY.md").write_text(md, encoding="utf-8")
 
     # Per-family operating prompts (dense, not padded)
     fam_prompts = []
