@@ -8,7 +8,8 @@ alwaysApply: true
 When the user lists many `/skills` or asks to "run all skills":
 
 1. Do **not** attempt to invoke every skill live.
-2. Use `data/skill_agency_registry.json` + `docs/SKILL-AGENCY-REGISTRY.md`.
+2. Lookup order: `.cursor/skills/<name>` → `data/plugin_agency_adops_fit.json` (`in_repo_skill_families`) → `data/skill_agency_registry.json` + `docs/SKILL-AGENCY-REGISTRY.md`.
 3. Operate by **family mini-agency** (EVP→Analyst) with daily/weekly/monthly stamp loops.
 4. 🚩 Impossible scale (900B chars, top-100 per title) → refuse; use prompt templates + ≤5 sourced role models.
 5. MCP: discover schema first; auth failures → red-flag, continue with docs.
+6. Registry rebuild (`scripts/build_skill_agency_registry.py`) is **non-destructive** for AdOps sidecar pointers (`adops_fit_sidecar` / `adops_fit_ts` / `master_prompt`) and re-appends `docs/fragments/skill-agency-registry-adops.md`.

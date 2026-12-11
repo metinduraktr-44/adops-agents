@@ -9,7 +9,7 @@
 3. Canva / Security / LATOS: flags unchanged (BRIEF-ONLY / ASSESS-ONLY / phased).
 4. Research: official URLs already in-repo + WebSearch. Skip Exa if `needsAuth`.
 5. Artifacts: docs + sidecar JSON. Do not regenerate `org.json`.
-6. If user dumps `/skill` list: map via registry, execute **zero** plugin skills.
+6. If user dumps `/skill` list: map via in-repo `.cursor/skills` → sidecar families → registry; execute **zero** marketplace plugin skills.
 
 ## When to pick this variant
 

@@ -30,7 +30,7 @@ Owner chat: Turkish, terse. Repo files: English + short TR note.
 
 | 🚩 Ask | Why | Alternative |
 |---|---|---|
-| Run all 900 skills / every MCP live | Wrong product + auth + cost + token death | Route by **family** (`data/skill_agency_registry.json`) |
+| Run all 900 skills / every MCP live | Wrong product + auth + cost + token death | Route: in-repo skills → `plugin_agency_adops_fit.json` → registry families |
 | 900B / 900M character prompt | Physically impossible | This file + generators + progressive `/devam` |
 | Invent top-100 experts per title | Fabrication ban | `data/title_top100_queues.json` sourced + `pending_query` |
 | `CANVA:ON` without OAuth | User action | Briefs/specs only |
@@ -84,9 +84,13 @@ Produce **only**:
 
 User names `/some-skill` or dumps 200 slash commands:
 
-1. Look up skill in `data/skill_agency_registry.json` → `family`.
+1. Resolve family with **this order** (do not skip to the 696-skill registry first):
+   1. In-repo `.cursor/skills/<name>/SKILL.md` if present (42 pack skills).
+   2. `data/plugin_agency_adops_fit.json` → `in_repo_skill_families` (`router`, `creative-canva`, `security-giga`, `latos`).
+   3. `data/skill_agency_registry.json` → `skills[]` → marketplace `family`.
+   Helper: `python3 scripts/plugin_agency_lookup.py <slug>`.
 2. Load **one** family prompt if present (`data/prompt_bank/`); else this file §0–§2.
-3. RACI = family `titles[]` (EVP owns MCP auth; Analyst stamps archive).
+3. RACI = family `titles[]` when on the marketplace registry; in-repo packs use pack EVP (`cto-platform` / `cmo-brand` / `coo-delivery`).
 4. **Execute** = read matching `.cursor/skills/<name>/SKILL.md` **or** plugin skill **only if** `adops_fit=use` and MCP auth is green.
 5. MCP: `GetDynamicTools` schema first. `needsAuth` / `error` → 🚩 docs-only.
 6. Stamp audit + bilgi tabanı.
