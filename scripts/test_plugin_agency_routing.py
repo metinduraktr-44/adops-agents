@@ -45,12 +45,45 @@ def main() -> None:
     figma = lookup_mod.lookup("figma-generate-design")
     if figma["source"] != "registry" or figma["family"] != "design-figma":
         fail(f"figma-generate-design expected registry/design-figma got {figma}")
+    if figma.get("adops_fit") != "docs":
+        fail(f"figma marketplace fit should be docs got {figma}")
     twilio = lookup_mod.lookup("twilio-sms-send-message")
     if twilio["source"] != "registry" or twilio["family"] != "comms-twilio":
         fail(f"twilio expected registry/comms-twilio got {twilio}")
+    if twilio.get("adops_fit") != "skip":
+        fail(f"twilio marketplace fit should be skip got {twilio}")
+    meta = lookup_mod.lookup("babysit")
+    if meta["source"] != "registry" or meta["family"] != "cursor-meta":
+        fail(f"babysit expected registry/cursor-meta got {meta}")
+    if meta.get("adops_fit") != "use":
+        fail(f"cursor-meta marketplace fit should be use got {meta}")
+    if lookup_mod.marketplace_fit_for_family("no-such-family", fit_preview := {"marketplace_families": []}) != "docs":
+        fail("unknown marketplace family must default to docs")
     missing = lookup_mod.lookup("not-a-real-skill-xyz")
     if missing["source"] != "unknown":
         fail(f"unknown skill should be unknown got {missing}")
+    if canva.get("adops_fit") != "docs":
+        fail(f"listed canva sidecar fit should stay docs got {canva}")
+    if router.get("adops_fit") != "use":
+        fail(f"listed router sidecar fit should stay use got {router}")
+
+    # Unlisted in-repo skill must not invent family `in-repo` or adops_fit=use
+    orig_dir = lookup_mod.SKILLS_DIR
+    with tempfile.TemporaryDirectory() as td:
+        ghost = Path(td) / "unlisted-pack-skill"
+        ghost.mkdir()
+        (ghost / "SKILL.md").write_text("# ghost\n", encoding="utf-8")
+        lookup_mod.SKILLS_DIR = Path(td)
+        try:
+            ghost_hit = lookup_mod.lookup("unlisted-pack-skill")
+        finally:
+            lookup_mod.SKILLS_DIR = orig_dir
+        if ghost_hit["source"] != "in-repo":
+            fail(f"unlisted pack skill source should be in-repo got {ghost_hit}")
+        if ghost_hit.get("family") is not None:
+            fail(f"unlisted pack skill must not invent a family got {ghost_hit}")
+        if ghost_hit.get("adops_fit") != "docs":
+            fail(f"unlisted pack skill adops_fit must be docs not use got {ghost_hit}")
 
     # --- figma family must not claim Canva briefs ---
     fit = json.loads((ROOT / "data" / "plugin_agency_adops_fit.json").read_text(encoding="utf-8"))
@@ -98,7 +131,9 @@ def main() -> None:
 
     print("OK plugin_agency_routing")
     print(f"  in_repo_skills={len(in_repo)}")
-    print(f"  canva={canva['family']} latos={latos['family']} figma_src={figma['source']}")
+    print(f"  canva={canva['family']}/{canva['adops_fit']} latos={latos['family']}")
+    print(f"  figma={figma['adops_fit']} twilio={twilio['adops_fit']} babysit={meta['adops_fit']}")
+    print(f"  unlisted_pack={ghost_hit['adops_fit']}")
     print(f"  preserved_keys={list(builder.ADOPS_META_KEYS)}")
 
 

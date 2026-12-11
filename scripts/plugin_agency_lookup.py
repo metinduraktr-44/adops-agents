@@ -33,13 +33,28 @@ def in_repo_skill_path(name: str) -> Path | None:
     return skill_md if skill_md.is_file() else None
 
 
+def _normalize_fit(value: object) -> str:
+    """Missing / unknown fit is docs — never silently `use`."""
+    if value in ("use", "docs", "skip"):
+        return str(value)
+    return "docs"
+
+
 def family_from_fit(name: str, fit: dict) -> tuple[str, str] | None:
     families = fit.get("in_repo_skill_families") or {}
     for fid, row in families.items():
         skills = row.get("skills") or []
         if name in skills:
-            return fid, str(row.get("adops_fit") or "docs")
+            return fid, _normalize_fit(row.get("adops_fit"))
     return None
+
+
+def marketplace_fit_for_family(family_id: str, fit: dict) -> str:
+    """Map a registry family id to sidecar marketplace adops_fit (use/docs/skip)."""
+    for row in fit.get("marketplace_families") or []:
+        if row.get("id") == family_id:
+            return _normalize_fit(row.get("adops_fit"))
+    return "docs"
 
 
 def family_from_registry(name: str, registry: dict) -> str | None:
@@ -58,13 +73,21 @@ def lookup(name: str) -> dict:
     fit_hit = family_from_fit(slug, fit)
 
     if local is not None:
-        family, adops_fit = fit_hit if fit_hit else ("in-repo", "use")
+        # Unlisted pack skill: docs, not use. Do not invent a family id.
+        if fit_hit:
+            family, adops_fit = fit_hit
+        else:
+            family, adops_fit = None, "docs"
+        try:
+            rel = str(local.relative_to(ROOT))
+        except ValueError:
+            rel = str(local)
         return {
             "skill": slug,
             "source": "in-repo",
             "family": family,
             "adops_fit": adops_fit,
-            "path": str(local.relative_to(ROOT)),
+            "path": rel,
         }
     if fit_hit:
         family, adops_fit = fit_hit
@@ -81,7 +104,7 @@ def lookup(name: str) -> dict:
             "skill": slug,
             "source": "registry",
             "family": fam,
-            "adops_fit": None,
+            "adops_fit": marketplace_fit_for_family(fam, fit),
             "path": str(REGISTRY_PATH.relative_to(ROOT)),
         }
     return {
