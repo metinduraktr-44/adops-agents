@@ -11,6 +11,7 @@
 - [x] **Aktivasyon Cursor ajanında uygulandı** (`apply_activation.py`) — Claude Code yapıştır **İPTAL** → ceo-orchestrator · 2026-08-04
 - [x] OpCo + ülke görev tahtaları (`docs/holding/gorevler/`, `docs/holding/ulkeler/`) → holdco-coo · 2026-08-04
 - [x] Günlük standup + HoldCo portföy 2026-08-04 → coo-delivery · 2026-08-04
+- [x] Plugin/MCP master prompt + adops_fit routing (900 live skill yok) → cto-platform · 2026-12-11
 - [ ] MCP auth: Exa/Twilio/PostHog/Harness ihtiyaçlarına göre Cursor MCP Authorize → Metin · 2026-08-10
 - [ ] OpCo native scaffold PR'ları (VizaTrack/Movea/…) — Metin onayı → holdco-cto · 2026-08-15
 - [ ] v2.1 push + Actions yeşil → inf-evp-tech-infra · 2026-07-18

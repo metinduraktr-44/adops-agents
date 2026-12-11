@@ -94,6 +94,16 @@ Her skill ailesi mini LLM ajansı: EVP→Analyst + günlük/haftalık/aylık dö
 3. Monthly: `scripts/monthly_research_refresh.py` + bu registry yeniden üretim
 4. Her öğrenim: BILGI_TABANI append + arşiv damgası
 
+## AdOps fit (this product — 2026-12-11)
+
+This repo is **not** a web app. Live 900-skill runs are refused.
+
+- Operator prompt: `docs/PLUGIN-AGENCY-MASTER-PROMPT.md`
+- Routing table: `docs/PLUGIN-AGENCY-ROUTING.md`
+- Sidecar (`use`/`docs`/`skip` per family): `data/plugin_agency_adops_fit.json`
+- In-repo skills: **42** under `.cursor/skills/` (router + Canva + Security + LATOS)
+
 ## 🚩
 - Skill'i 'çalıştır' = ilgili skill dosyasını oku + MCP auth varsa çağır; yoksa red-flag.
 - Top-100 kişi / 900M+ karakter prompt üretilmez (K-003).
+- 🚩 900 skills live = refuse · family route only.
