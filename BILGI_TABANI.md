@@ -1742,3 +1742,5 @@ Sistem "öğrenmesi" burada birikir. Her gecelik döngü yeni başlık ekler; bi
 - [2026-12-11T04:36:15Z] gunluk-operasyon: standup+makale üretildi; nöbet seo/cro/ana; konu programmatic-supply-path-2026.
 
 - [2026-12-11T11:05:00Z] plugin-agency-master-prompt: kullanıcı meta-promptu runnable hale getirildi (`docs/PLUGIN-AGENCY-MASTER-PROMPT.md` + conservative/research-loop/canva-sec-latos). 43 aile `data/plugin_agency_adops_fit.json` ile use/docs/skip. Transcript bc-fee138df… grep: 900 skill + 900B + fake top-100 tekrar 🚩. Exa needsAuth. MCP sourced ≤5 (Soria Parra, Spahr-Summers, Anthropic, spec repo, cursor/plugins). Öğrenim: “bütün skill’ler çalışsın” = registry route + 1–3 artifact; in-repo 42 skill asıl yüzey.
+
+- [2026-12-11T11:10:29Z] plugin-agency-bugbot-640: registry rebuild sidecar korur (`merge_adops_meta` + fragment). Lookup: in-repo → adops_fit → registry (`scripts/plugin_agency_lookup.py`). design-figma Canva brief tetiklemez (creative-canva). Öğrenim: 42 in-repo skill registry'de yok; sidecar asıl yüzey. Rebuild JSON'u sıfırdan yazmak `_meta` pointer siler.

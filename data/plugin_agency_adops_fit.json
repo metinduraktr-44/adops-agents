@@ -37,7 +37,7 @@
     {"id": "cursor-meta", "adops_fit": "use", "when": "Cloud Agent diagnostics, this run's bcId", "skip": "never for batch-fetch / run-info"},
     {"id": "research-core", "adops_fit": "docs", "when": "sourced research if Exa authorized", "skip": "needsAuth → WebSearch + pending_query"},
     {"id": "web-intel", "adops_fit": "docs", "when": "competitor landing research with owner-approved scraper MCP", "skip": "live scrape without auth; 900 URL dumps"},
-    {"id": "design-figma", "adops_fit": "docs", "when": "Canva briefs after CONTEXT_BRIEF filled", "skip": "Canva mutations; Figma live unless brand work"},
+    {"id": "design-figma", "adops_fit": "docs", "when": "Figma file / design-system work (`figma-*` skills) when brand already lives in Figma", "skip": "Canva briefs and CONTEXT_BRIEF (family creative-canva); Figma live mutate unless owner-approved brand work"},
     {"id": "product-docs", "adops_fit": "docs", "when": "PRD/docs search (ChatPRD/Mintlify)", "skip": "creating fake PRDs for a web app this repo is not"},
     {"id": "collab-slack", "adops_fit": "skip", "when": "never until Slack MCP auth + owner channel", "skip": "always for this pack"},
     {"id": "web-vercel", "adops_fit": "skip", "when": "only if a real Next app is added", "skip": "vercel link, domain purchase, this non-web-app"},
