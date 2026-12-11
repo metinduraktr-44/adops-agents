@@ -13,7 +13,7 @@
 - status: GECTI
 
 ## Research-loop continue
-- ts: 2026-12-02T05:08:59Z
+- ts: 2026-12-11T10:59:12Z
 - archive_first: prior=2026-11 {'path': 'data/arsiv/2026-11/snapshot.json', 'ts': '2026-11-02T05:07:33Z', 'skills_count': 132}
 - queues: sourced=79 pending=2021 (no invented names)
 - skill_agency_registry: rebuilt stamp, no live skill invoke

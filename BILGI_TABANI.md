@@ -1740,3 +1740,10 @@ Sistem "öğrenmesi" burada birikir. Her gecelik döngü yeni başlık ekler; bi
 - Ran read->distill->produce->validate->stamp. Generation: off.
 
 - [2026-12-11T04:36:15Z] gunluk-operasyon: standup+makale üretildi; nöbet seo/cro/ana; konu programmatic-supply-path-2026.
+- [2026-12-11T10:59:12Z] arastirma-dongusu: 2026-12 odak ret/seo/cro/ana; kaynaklar.json güncellendi; önceki arşiv=2026-12-arastirma.md.
+- [2026-12-11T10:59:12Z] research-loop-continue: 2026-12 arşiv-önce prev=2026-11; queues sourced=79 pending=2021; registry damga; skill canlı çağrı yok. Öğrenim: mid-cycle = oku arşiv → kuyruk damgala (pending kalır) → research_loop+registry; .docx yoksa #628 extract'e dokunma.
+
+### 2026-12-11 — Plugin/MCP operating prompt
+- Araştırıldı: progressive disclosure, MCP OAuth/PKCE, router patterns (kaynaklı).
+- Varyant B+D seçildi; live-all/900M reddedildi.
+- Run: `/eklenti-calistir` · `REPORTS/PLUGIN-OPS-RUN-2026-12-11.md`.
