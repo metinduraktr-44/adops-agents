@@ -19,3 +19,14 @@
 - skill_agency_registry: rebuilt stamp, no live skill invoke
 - Claude Code .docx/.pdf: VM'de yok → PR #628 extract duruyor
 - Security MODE: ASSESS-ONLY
+
+## Plugin/MCP agency prompt (2026-12-11)
+
+- ts: 2026-12-11T11:05:00Z
+- prior: this file 2026-12-02 + `arsiv/2026-12-arastirma.md`
+- Exa: needsAuth 🚩 — WebSearch only
+- sourced: MCP authors David Soria Parra + Justin Spahr-Summers (Anthropic 2024-11-25); Agent Skills spec; cursor/plugins; marketplace blog
+- pending_query: remaining “top-100” plugin/MCP people **not invented**
+- outputs: `docs/PLUGIN-AGENCY-MASTER-PROMPT.md`, `docs/PLUGIN-AGENCY-ROUTING.md`, `data/plugin_agency_adops_fit.json`, `arsiv/2026-12-plugin-mcp-research.md`
+- live skill invoke: **0** (K-003)
+- Canva BRIEF-ONLY · MODE ASSESS-ONLY · org 600 untouched

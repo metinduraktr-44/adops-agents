@@ -1,0 +1,81 @@
+{
+  "_meta": {
+    "ts": "2026-12-11T11:05:00Z",
+    "product": "adops-agents component pack (not a web app)",
+    "policy": "K-003: family route; skip live marketplace sprawl; no invented experts",
+    "in_repo_skills": 42,
+    "registry_families": 43,
+    "session_mcp_note": "session catalog is large; invoke only when adops_fit=use and auth green",
+    "note_tr": "Canlı 900 skill yok. use=oku+gerekirse 1 MCP. skip=çağırma."
+  },
+  "in_repo_skill_families": {
+    "router": {
+      "evp": "cto-platform",
+      "skills": ["skill-agency-router", "domain-obs-router", "holding-agency-router"],
+      "adops_fit": "use"
+    },
+    "creative-canva": {
+      "evp": "cmo-brand",
+      "skills": ["canva-brand-check", "canva-bulk-create", "canva-design-feedback", "canva-edit-design", "canva-export-pipeline", "canva-implement-feedback", "canva-production-pipeline", "canva-resize-for-social", "brief-writer", "creative-scenarios", "spec-matrix", "archive-loop"],
+      "adops_fit": "docs",
+      "constraint": "CANVA:BRIEF-ONLY until OAuth"
+    },
+    "security-giga": {
+      "evp": "cto-platform",
+      "skills": ["agent-context-hygiene", "secret-hygiene", "threat-modeling", "layers-engine", "firewall-engine", "encryption-engine", "change-protocol-engine", "transparent-code-engine", "conditional-policy-engine", "cloud-security-posture", "compliance-mapper", "crypto-agility", "detection-engineering", "iam-hardening", "incident-response", "privacy-engineering", "sbom-provenance", "security-expert-engine", "security-qa", "vulnerability-management", "zero-trust-architect"],
+      "adops_fit": "docs",
+      "constraint": "MODE=ASSESS-ONLY until SEC-T003"
+    },
+    "latos": {
+      "evp": "coo-delivery",
+      "skills": ["title-discovery", "job-card-engine", "talent-engine", "expert-engine", "prompt-engine", "roadmap-engine"],
+      "adops_fit": "use",
+      "constraint": "phased generator; no skip-titles; no fake top-100"
+    }
+  },
+  "marketplace_families": [
+    {"id": "cursor-meta", "adops_fit": "use", "when": "Cloud Agent diagnostics, this run's bcId", "skip": "never for batch-fetch / run-info"},
+    {"id": "research-core", "adops_fit": "docs", "when": "sourced research if Exa authorized", "skip": "needsAuth → WebSearch + pending_query"},
+    {"id": "web-intel", "adops_fit": "docs", "when": "competitor landing research with owner-approved scraper MCP", "skip": "live scrape without auth; 900 URL dumps"},
+    {"id": "design-figma", "adops_fit": "docs", "when": "Canva briefs after CONTEXT_BRIEF filled", "skip": "Canva mutations; Figma live unless brand work"},
+    {"id": "product-docs", "adops_fit": "docs", "when": "PRD/docs search (ChatPRD/Mintlify)", "skip": "creating fake PRDs for a web app this repo is not"},
+    {"id": "collab-slack", "adops_fit": "skip", "when": "never until Slack MCP auth + owner channel", "skip": "always for this pack"},
+    {"id": "web-vercel", "adops_fit": "skip", "when": "only if a real Next app is added", "skip": "vercel link, domain purchase, this non-web-app"},
+    {"id": "backend-convex", "adops_fit": "skip", "when": "n/a", "skip": "no convex/ backend in this repo"},
+    {"id": "backend-encore", "adops_fit": "skip", "when": "n/a", "skip": "no Encore app"},
+    {"id": "comms-twilio", "adops_fit": "skip", "when": "n/a", "skip": "no messaging product here"},
+    {"id": "product-analytics", "adops_fit": "skip", "when": "n/a", "skip": "no PostHog app traffic"},
+    {"id": "experimentation", "adops_fit": "skip", "when": "n/a", "skip": "no production flags"},
+    {"id": "db-relational", "adops_fit": "skip", "when": "n/a", "skip": "no app database"},
+    {"id": "db-cockroach", "adops_fit": "skip", "when": "n/a", "skip": "no cluster"},
+    {"id": "db-mongo", "adops_fit": "skip", "when": "n/a", "skip": "no Atlas"},
+    {"id": "db-scylla", "adops_fit": "skip", "when": "n/a", "skip": "no Scylla"},
+    {"id": "olap-clickhouse", "adops_fit": "skip", "when": "n/a", "skip": "no OLAP warehouse"},
+    {"id": "search-opensearch", "adops_fit": "skip", "when": "n/a", "skip": "no search cluster"},
+    {"id": "vector-ai", "adops_fit": "skip", "when": "n/a", "skip": "no vector index to operate"},
+    {"id": "data-pipeline", "adops_fit": "skip", "when": "n/a", "skip": "no Airflow/dbt project"},
+    {"id": "bi-analytics", "adops_fit": "skip", "when": "n/a", "skip": "Hex/Snowflake not wired"},
+    {"id": "ml-hf", "adops_fit": "docs", "when": "optional model-card language in articles", "skip": "HF inference spend"},
+    {"id": "cloud-aws", "adops_fit": "skip", "when": "n/a", "skip": "no AWS account ops from this pack"},
+    {"id": "cloud-azure", "adops_fit": "skip", "when": "n/a", "skip": "no Azure tenant"},
+    {"id": "cloud-render", "adops_fit": "skip", "when": "n/a", "skip": "no Render service"},
+    {"id": "edge-cf", "adops_fit": "skip", "when": "n/a", "skip": "no Workers app"},
+    {"id": "baas-appwrite", "adops_fit": "skip", "when": "n/a", "skip": "no Appwrite project"},
+    {"id": "mobile-firebase", "adops_fit": "skip", "when": "holding iOS/Android OpCo later", "skip": "no mobile app in this repo"},
+    {"id": "cicd-harness", "adops_fit": "skip", "when": "n/a", "skip": "GitHub Actions already validates"},
+    {"id": "qa-browserstack", "adops_fit": "skip", "when": "n/a", "skip": "no GUI product to test"},
+    {"id": "obs-elastic", "adops_fit": "docs", "when": "Domain 1–7 observability pack is reference IaC only", "skip": "live cluster / apply TF"},
+    {"id": "obs-observe", "adops_fit": "skip", "when": "n/a", "skip": "no Observe tenant"},
+    {"id": "obs-datadog", "adops_fit": "skip", "when": "n/a", "skip": "no APM product"},
+    {"id": "obs-grafana", "adops_fit": "skip", "when": "n/a", "skip": "no Grafana Cloud app"},
+    {"id": "obs-sentry", "adops_fit": "skip", "when": "n/a", "skip": "no runtime errors to ingest"},
+    {"id": "obs-antimetal", "adops_fit": "skip", "when": "n/a", "skip": "no infra RCA target"},
+    {"id": "obs-tierzero", "adops_fit": "skip", "when": "n/a", "skip": "no production service"},
+    {"id": "ops-pagerduty", "adops_fit": "docs", "when": "domain_pack alert policy (WARN Slack / CRITICAL PD) as text", "skip": "live PD incidents"},
+    {"id": "auth-identity", "adops_fit": "skip", "when": "n/a", "skip": "no Clerk/WorkOS app users"},
+    {"id": "api-postman", "adops_fit": "skip", "when": "n/a", "skip": "no public HTTP API"},
+    {"id": "supply-jfrog", "adops_fit": "docs", "when": "SBOM notes in ASSESS-ONLY", "skip": "live Xray; catalog OFF"},
+    {"id": "motion-ui", "adops_fit": "skip", "when": "n/a", "skip": "GSAP skills for a site this repo is not"},
+    {"id": "workflow-temporal", "adops_fit": "skip", "when": "n/a", "skip": "cron is GitHub Actions + bash"}
+  ]
+}
