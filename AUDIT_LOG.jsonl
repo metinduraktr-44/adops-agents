@@ -1137,3 +1137,4 @@
 {"ts":"2026-12-11T11:00:27Z","op":"plugin-mcp-operating-prompt-run","result":"GECTI","note":"B+D family route; Exa/Vercel needsAuth; Canva ready BRIEF-ONLY"}
 {"ts_start":"2026-12-12T00:14:10Z","ts_end":"2026-12-12T00:14:12Z","islem":"nightly","denetim":"RUN"}
 {"ts": "2026-12-12T01:07:15Z", "op": "holding-arastirma", "day": "2026-12-12", "focus": ["hukuk-lead", "platform-shared-lead", "holdco-ceo"], "ulke": ["AE", "NL"], "outputs": ["arsiv/holding/2026-12-12.md", "data/holding_kaynaklar.json"], "validation": "GECTI", "chain": "prev=2026-12-11.md"}
+{"ts": "2026-12-12T04:36:09Z", "op": "gunluk-operasyon", "onduty": ["cro", "ana", "dsc"], "outputs": ["gundem/2026-12-12-standup.md", "makaleler/2026-12-12-skan-vs-sandbox-attribution.md", "IS_LISTESI.md"], "validation": "GECTI", "chain": "prev-run-read=BILGI_TABANI.md"}
