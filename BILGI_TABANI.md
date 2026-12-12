@@ -1747,3 +1747,6 @@ Sistem "öğrenmesi" burada birikir. Her gecelik döngü yeni başlık ekler; bi
 - Araştırıldı: progressive disclosure, MCP OAuth/PKCE, router patterns (kaynaklı).
 - Varyant B+D seçildi; live-all/900M reddedildi.
 - Run: `/eklenti-calistir` · `REPORTS/PLUGIN-OPS-RUN-2026-12-11.md`.
+
+## 2026-12-12T00:14:12Z — nightly run
+- Ran read->distill->produce->validate->stamp. Generation: off.
