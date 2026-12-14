@@ -1141,3 +1141,4 @@
 {"ts_start":"2026-12-13T00:15:09Z","ts_end":"2026-12-13T00:15:10Z","islem":"nightly","denetim":"RUN"}
 {"ts": "2026-12-13T01:08:59Z", "op": "holding-arastirma", "day": "2026-12-13", "focus": ["holdco-coo", "holdco-cfo", "holdco-clo"], "ulke": ["NL", "TR"], "outputs": ["arsiv/holding/2026-12-13.md", "data/holding_kaynaklar.json"], "validation": "GECTI", "chain": "prev=2026-12-12.md"}
 {"ts": "2026-12-13T04:36:04Z", "op": "gunluk-operasyon", "onduty": ["ana", "dsc", "ops"], "outputs": ["gundem/2026-12-13-standup.md", "makaleler/2026-12-13-pmax-transparency-levers.md", "IS_LISTESI.md"], "validation": "GECTI", "chain": "prev-run-read=BILGI_TABANI.md"}
+{"ts_start":"2026-12-14T00:15:13Z","ts_end":"2026-12-14T00:15:15Z","islem":"nightly","denetim":"RUN"}
