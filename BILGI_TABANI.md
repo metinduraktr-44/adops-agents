@@ -1758,3 +1758,5 @@ Sistem "öğrenmesi" burada birikir. Her gecelik döngü yeni başlık ekler; bi
 - [2026-12-13T04:36:04Z] gunluk-operasyon: standup+makale üretildi; nöbet ana/dsc/ops; konu pmax-transparency-levers.
 ## 2026-12-14T00:15:15Z — nightly run
 - Ran read->distill->produce->validate->stamp. Generation: off.
+
+- [2026-12-14T04:39:53Z] gunluk-operasyon: standup+makale üretildi; nöbet dsc/ops/cre; konu ctv-buying-checklist.
