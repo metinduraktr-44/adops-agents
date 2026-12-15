@@ -1146,3 +1146,4 @@
 {"ts": "2026-12-14T04:39:53Z", "op": "gunluk-operasyon", "onduty": ["dsc", "ops", "cre"], "outputs": ["gundem/2026-12-14-standup.md", "makaleler/2026-12-14-ctv-buying-checklist.md", "IS_LISTESI.md"], "validation": "GECTI", "chain": "prev-run-read=BILGI_TABANI.md"}
 {"ts": "2026-12-14T06:34:28Z", "op": "liderlik-sync", "outputs": ["toplantilar/2026-12-14-liderlik.md"], "validation": "GECTI"}
 {"ts_start":"2026-12-15T00:14:05Z","ts_end":"2026-12-15T00:14:07Z","islem":"nightly","denetim":"RUN"}
+{"ts": "2026-12-15T01:06:43Z", "op": "holding-arastirma", "day": "2026-12-15", "focus": ["permergrowth-lead", "vizatrack-lead", "movea-lead"], "ulke": ["DE", "GB"], "outputs": ["arsiv/holding/2026-12-15.md", "data/holding_kaynaklar.json"], "validation": "GECTI", "chain": "prev=2026-12-14.md"}
