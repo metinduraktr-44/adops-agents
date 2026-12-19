@@ -1159,3 +1159,4 @@
 {"ts": "2026-12-18T04:31:26Z", "op": "gunluk-operasyon", "onduty": ["cls", "nbd", "prt"], "outputs": ["gundem/2026-12-18-standup.md", "makaleler/2026-12-18-creative-fatigue-signals.md", "IS_LISTESI.md"], "validation": "GECTI", "chain": "prev-run-read=BILGI_TABANI.md"}
 {"ts_start":"2026-12-19T00:09:46Z","ts_end":"2026-12-19T00:09:48Z","islem":"nightly","denetim":"RUN"}
 {"ts": "2026-12-19T01:01:30Z", "op": "holding-arastirma", "day": "2026-12-19", "focus": ["adops-agents-lead", "permergrowth-lead", "vizatrack-lead"], "ulke": ["NL", "TR"], "outputs": ["arsiv/holding/2026-12-19.md", "data/holding_kaynaklar.json"], "validation": "GECTI", "chain": "prev=2026-12-18.md"}
+{"ts": "2026-12-19T04:31:10Z", "op": "gunluk-operasyon", "onduty": ["nbd", "prt", "prd"], "outputs": ["gundem/2026-12-19-standup.md", "makaleler/2026-12-19-consent-mode-v2-pitfalls.md", "IS_LISTESI.md"], "validation": "GECTI", "chain": "prev-run-read=BILGI_TABANI.md"}
