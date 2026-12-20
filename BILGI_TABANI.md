@@ -1783,3 +1783,5 @@ Sistem "öğrenmesi" burada birikir. Her gecelik döngü yeni başlık ekler; bi
 - [2026-12-19T04:31:10Z] gunluk-operasyon: standup+makale üretildi; nöbet nbd/prt/prd; konu consent-mode-v2-pitfalls.
 ## 2026-12-20T00:10:43Z — nightly run
 - Ran read->distill->produce->validate->stamp. Generation: off.
+
+- [2026-12-20T04:31:21Z] gunluk-operasyon: standup+makale üretildi; nöbet prt/prd/fin; konu claude-code-agents-for-adops.
