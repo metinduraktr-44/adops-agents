@@ -1163,3 +1163,4 @@
 {"ts_start":"2026-12-20T00:10:41Z","ts_end":"2026-12-20T00:10:43Z","islem":"nightly","denetim":"RUN"}
 {"ts": "2026-12-20T01:01:31Z", "op": "holding-arastirma", "day": "2026-12-20", "focus": ["movea-lead", "cigkoftem-lead", "hukuk-lead"], "ulke": ["TR", "DE"], "outputs": ["arsiv/holding/2026-12-20.md", "data/holding_kaynaklar.json"], "validation": "GECTI", "chain": "prev=2026-12-19.md"}
 {"ts": "2026-12-20T04:31:21Z", "op": "gunluk-operasyon", "onduty": ["prt", "prd", "fin"], "outputs": ["gundem/2026-12-20-standup.md", "makaleler/2026-12-20-claude-code-agents-for-adops.md", "IS_LISTESI.md"], "validation": "GECTI", "chain": "prev-run-read=BILGI_TABANI.md"}
+{"ts_start":"2026-12-21T00:11:34Z","ts_end":"2026-12-21T00:11:36Z","islem":"nightly","denetim":"RUN"}
