@@ -1792,3 +1792,5 @@ Sistem "öğrenmesi" burada birikir. Her gecelik döngü yeni başlık ekler; bi
 - [2026-12-21T06:25:44Z] liderlik-sync: tutanak toplantilar/2026-12-21-liderlik.md; açık P0=8, gelir aksiyonu=19.
 ## 2026-12-22T00:10:59Z — nightly run
 - Ran read->distill->produce->validate->stamp. Generation: off.
+
+- [2026-12-22T04:31:49Z] gunluk-operasyon: standup+makale üretildi; nöbet fin/leg/tal; konu incrementality-geo-holdouts.
