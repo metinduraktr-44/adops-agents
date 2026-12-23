@@ -1796,3 +1796,5 @@ Sistem "öğrenmesi" burada birikir. Her gecelik döngü yeni başlık ekler; bi
 - [2026-12-22T04:31:49Z] gunluk-operasyon: standup+makale üretildi; nöbet fin/leg/tal; konu incrementality-geo-holdouts.
 ## 2026-12-23T00:10:39Z — nightly run
 - Ran read->distill->produce->validate->stamp. Generation: off.
+
+- [2026-12-23T04:31:23Z] gunluk-operasyon: standup+makale üretildi; nöbet leg/tal/inf; konu sa360-bid-strategy-selection.

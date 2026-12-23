@@ -1172,3 +1172,4 @@
 {"ts": "2026-12-22T04:31:49Z", "op": "gunluk-operasyon", "onduty": ["fin", "leg", "tal"], "outputs": ["gundem/2026-12-22-standup.md", "makaleler/2026-12-22-incrementality-geo-holdouts.md", "IS_LISTESI.md"], "validation": "GECTI", "chain": "prev-run-read=BILGI_TABANI.md"}
 {"ts_start":"2026-12-23T00:10:38Z","ts_end":"2026-12-23T00:10:39Z","islem":"nightly","denetim":"RUN"}
 {"ts": "2026-12-23T01:01:36Z", "op": "holding-arastirma", "day": "2026-12-23", "focus": ["holdco-cdo", "adops-agents-lead", "permergrowth-lead"], "ulke": ["US", "AE"], "outputs": ["arsiv/holding/2026-12-23.md", "data/holding_kaynaklar.json"], "validation": "GECTI", "chain": "prev=2026-12-22.md"}
+{"ts": "2026-12-23T04:31:23Z", "op": "gunluk-operasyon", "onduty": ["leg", "tal", "inf"], "outputs": ["gundem/2026-12-23-standup.md", "makaleler/2026-12-23-sa360-bid-strategy-selection.md", "IS_LISTESI.md"], "validation": "GECTI", "chain": "prev-run-read=BILGI_TABANI.md"}
