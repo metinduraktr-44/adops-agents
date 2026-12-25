@@ -8,8 +8,8 @@ semantic/injection, reference/SSRF, known-patterns, independent review.
 Weekly SARIF audit: `.github/workflows/security-audit.yml` → Security → Code scanning (category `ajans-audit`).
 
 ## Reporting a vulnerability
-Open a private security advisory (Security → Advisories → Report a vulnerability)
-or email **metindurak.tr@gmail.com**. Response target: 72h. Please do not open public
+Open a private security advisory (Security → Advisories → Report a vulnerability):
+https://github.com/metinduraktr-44/adops-agents/security/advisories/new . Response target: 72h. Please do not open public
 issues for exploitable findings.
 
 **TR:** Güvenlik bulgusu için private advisory ya da e-posta; kamuya açık issue açma. Yanıt hedefi 72 saat.

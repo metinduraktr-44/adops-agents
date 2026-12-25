@@ -110,7 +110,7 @@ Open-source traction → monetize like the ecosystem does. Live tracker: [`docs/
 4. **Premium plugin pack** (advanced agents, sold/licensed — core stays MIT).
 5. **Inbound lead funnel** to the agency — the highest-value channel for a media expert.
 
-**Work with us:** need a performance-marketing / programmatic setup audited or built by this system? Open an issue with the `lead` label or email **metindurak.tr@gmail.com** — a pitch brief comes back within 48h.
+**Work with us:** need a performance-marketing / programmatic setup audited or built by this system? Open an issue with the `lead` label — a pitch brief comes back within 48h.
 
 ## 🇹🇷 Türkçe özet
 600 ajanlık, 6 kademeli, 20 departmanlı **AI ajans** olarak yapılandırılmış performans pazarlama bileşen paketi. Günlük standup + iş listesi + makale, haftalık liderlik toplantısı, aylık yönetim kurulu — hepsi cron ile 7/24, her koşum denetim zincirine damgalı. Anayasa: `docs/MASTER-PROMPT-AJANS.md` (924 başlık). Gelir: sponsorluk / öne çıkarma / referral / premium paket / ajansa inbound lead.
