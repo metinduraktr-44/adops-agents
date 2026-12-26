@@ -1181,3 +1181,4 @@
 {"ts": "2026-12-25T04:32:07Z", "op": "gunluk-operasyon", "onduty": ["inf", "prg", "sea"], "outputs": ["gundem/2026-12-25-standup.md", "makaleler/2026-12-25-agency-ai-org-design.md", "IS_LISTESI.md"], "validation": "GECTI", "chain": "prev-run-read=BILGI_TABANI.md"}
 {"ts_start":"2026-12-26T00:10:05Z","ts_end":"2026-12-26T00:10:07Z","islem":"nightly","denetim":"RUN"}
 {"ts": "2026-12-26T01:01:34Z", "op": "holding-arastirma", "day": "2026-12-26", "focus": ["holdco-coo", "holdco-cfo", "holdco-clo"], "ulke": ["TR", "DE"], "outputs": ["arsiv/holding/2026-12-26.md", "data/holding_kaynaklar.json"], "validation": "GECTI", "chain": "prev=2026-12-25.md"}
+{"ts": "2026-12-26T04:31:07Z", "op": "gunluk-operasyon", "onduty": ["prg", "sea", "soc"], "outputs": ["gundem/2026-12-26-standup.md", "makaleler/2026-12-26-programmatic-supply-path-2026.md", "IS_LISTESI.md"], "validation": "GECTI", "chain": "prev-run-read=BILGI_TABANI.md"}

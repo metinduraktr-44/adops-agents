@@ -1808,3 +1808,5 @@ Sistem "öğrenmesi" burada birikir. Her gecelik döngü yeni başlık ekler; bi
 - [2026-12-25T04:32:07Z] gunluk-operasyon: standup+makale üretildi; nöbet inf/prg/sea; konu agency-ai-org-design.
 ## 2026-12-26T00:10:07Z — nightly run
 - Ran read->distill->produce->validate->stamp. Generation: off.
+
+- [2026-12-26T04:31:07Z] gunluk-operasyon: standup+makale üretildi; nöbet prg/sea/soc; konu programmatic-supply-path-2026.
