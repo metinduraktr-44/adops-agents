@@ -1184,3 +1184,4 @@
 {"ts": "2026-12-26T04:31:07Z", "op": "gunluk-operasyon", "onduty": ["prg", "sea", "soc"], "outputs": ["gundem/2026-12-26-standup.md", "makaleler/2026-12-26-programmatic-supply-path-2026.md", "IS_LISTESI.md"], "validation": "GECTI", "chain": "prev-run-read=BILGI_TABANI.md"}
 {"ts_start":"2026-12-27T00:11:34Z","ts_end":"2026-12-27T00:11:35Z","islem":"nightly","denetim":"RUN"}
 {"ts": "2026-12-27T01:01:30Z", "op": "holding-arastirma", "day": "2026-12-27", "focus": ["holdco-cto", "holdco-cdo", "adops-agents-lead"], "ulke": ["DE", "GB"], "outputs": ["arsiv/holding/2026-12-27.md", "data/holding_kaynaklar.json"], "validation": "GECTI", "chain": "prev=2026-12-26.md"}
+{"ts": "2026-12-27T04:31:34Z", "op": "gunluk-operasyon", "onduty": ["sea", "soc", "mob"], "outputs": ["gundem/2026-12-27-standup.md", "makaleler/2026-12-27-skan-vs-sandbox-attribution.md", "IS_LISTESI.md"], "validation": "GECTI", "chain": "prev-run-read=BILGI_TABANI.md"}
