@@ -1188,3 +1188,4 @@
 {"ts_start":"2026-12-28T00:11:49Z","ts_end":"2026-12-28T00:11:50Z","islem":"nightly","denetim":"RUN"}
 {"ts": "2026-12-28T01:01:48Z", "op": "holding-arastirma", "day": "2026-12-28", "focus": ["permergrowth-lead", "vizatrack-lead", "movea-lead"], "ulke": ["GB", "US"], "outputs": ["arsiv/holding/2026-12-28.md", "data/holding_kaynaklar.json"], "validation": "GECTI", "chain": "prev=2026-12-27.md"}
 {"ts": "2026-12-28T04:34:55Z", "op": "gunluk-operasyon", "onduty": ["soc", "mob", "ret"], "outputs": ["gundem/2026-12-28-standup.md", "makaleler/2026-12-28-pmax-transparency-levers.md", "IS_LISTESI.md"], "validation": "GECTI", "chain": "prev-run-read=BILGI_TABANI.md"}
+{"ts": "2026-12-28T06:27:09Z", "op": "liderlik-sync", "outputs": ["toplantilar/2026-12-28-liderlik.md"], "validation": "GECTI"}
