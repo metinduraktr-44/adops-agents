@@ -1814,3 +1814,5 @@ Sistem "öğrenmesi" burada birikir. Her gecelik döngü yeni başlık ekler; bi
 - Ran read->distill->produce->validate->stamp. Generation: off.
 
 - [2026-12-27T04:31:34Z] gunluk-operasyon: standup+makale üretildi; nöbet sea/soc/mob; konu skan-vs-sandbox-attribution.
+## 2026-12-28T00:11:50Z — nightly run
+- Ran read->distill->produce->validate->stamp. Generation: off.
