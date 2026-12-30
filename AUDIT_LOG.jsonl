@@ -1192,3 +1192,4 @@
 {"ts_start":"2026-12-29T00:12:04Z","ts_end":"2026-12-29T00:12:05Z","islem":"nightly","denetim":"RUN"}
 {"ts": "2026-12-29T01:07:18Z", "op": "holding-arastirma", "day": "2026-12-29", "focus": ["cigkoftem-lead", "hukuk-lead", "platform-shared-lead"], "ulke": ["US", "AE"], "outputs": ["arsiv/holding/2026-12-29.md", "data/holding_kaynaklar.json"], "validation": "GECTI", "chain": "prev=2026-12-28.md"}
 {"ts": "2026-12-29T04:41:11Z", "op": "gunluk-operasyon", "onduty": ["mob", "ret", "seo"], "outputs": ["gundem/2026-12-29-standup.md", "makaleler/2026-12-29-ctv-buying-checklist.md", "IS_LISTESI.md"], "validation": "GECTI", "chain": "prev-run-read=BILGI_TABANI.md"}
+{"ts_start":"2026-12-30T00:10:49Z","ts_end":"2026-12-30T00:10:51Z","islem":"nightly","denetim":"RUN"}
