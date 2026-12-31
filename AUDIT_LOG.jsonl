@@ -1196,3 +1196,4 @@
 {"ts": "2026-12-30T01:01:42Z", "op": "holding-arastirma", "day": "2026-12-30", "focus": ["holdco-ceo", "holdco-coo", "holdco-cfo"], "ulke": ["AE", "NL"], "outputs": ["arsiv/holding/2026-12-30.md", "data/holding_kaynaklar.json"], "validation": "GECTI", "chain": "prev=2026-12-29.md"}
 {"ts": "2026-12-30T04:32:14Z", "op": "gunluk-operasyon", "onduty": ["ret", "seo", "cro"], "outputs": ["gundem/2026-12-30-standup.md", "makaleler/2026-12-30-capi-signal-health.md", "IS_LISTESI.md"], "validation": "GECTI", "chain": "prev-run-read=BILGI_TABANI.md"}
 {"ts_start":"2026-12-31T00:10:38Z","ts_end":"2026-12-31T00:10:39Z","islem":"nightly","denetim":"RUN"}
+{"ts": "2026-12-31T01:01:30Z", "op": "holding-arastirma", "day": "2026-12-31", "focus": ["holdco-clo", "holdco-cto", "holdco-cdo"], "ulke": ["NL", "TR"], "outputs": ["arsiv/holding/2026-12-31.md", "data/holding_kaynaklar.json"], "validation": "GECTI", "chain": "prev=2026-12-30.md"}
