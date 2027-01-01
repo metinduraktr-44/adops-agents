@@ -1833,3 +1833,5 @@ Sistem "öğrenmesi" burada birikir. Her gecelik döngü yeni başlık ekler; bi
 - [2026-12-31T04:31:35Z] gunluk-operasyon: standup+makale üretildi; nöbet seo/cro/ana; konu retail-media-tr-landscape.
 ## 2027-01-01T00:11:50Z — nightly run
 - Ran read->distill->produce->validate->stamp. Generation: off.
+
+- [2027-01-01T04:31:24Z] gunluk-operasyon: standup+makale üretildi; nöbet sea/soc/mob; konu skan-vs-sandbox-attribution.
