@@ -1836,3 +1836,4 @@ Sistem "öğrenmesi" burada birikir. Her gecelik döngü yeni başlık ekler; bi
 
 - [2027-01-01T04:31:24Z] gunluk-operasyon: standup+makale üretildi; nöbet sea/soc/mob; konu skan-vs-sandbox-attribution.
 - [2027-01-01T06:04:43Z] arastirma-dongusu: 2027-01 odak prg/sea/soc/mob; kaynaklar.json güncellendi; önceki arşiv=2026-12-arastirma.md.
+- [2027-01-01T06:10:14Z] kurul: tutanak toplantilar/2027-01-01-kurul.md; açık P0=8, gelir aksiyonu=19.
