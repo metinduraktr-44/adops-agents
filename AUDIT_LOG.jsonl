@@ -1201,3 +1201,4 @@
 {"ts_start":"2027-01-01T00:11:48Z","ts_end":"2027-01-01T00:11:50Z","islem":"nightly","denetim":"RUN"}
 {"ts": "2027-01-01T01:01:45Z", "op": "holding-arastirma", "day": "2027-01-01", "focus": ["holdco-clo", "holdco-cto", "holdco-cdo"], "ulke": ["DE", "GB"], "outputs": ["arsiv/holding/2027-01-01.md", "data/holding_kaynaklar.json"], "validation": "GECTI", "chain": "prev=2026-12-31.md"}
 {"ts": "2027-01-01T04:31:24Z", "op": "gunluk-operasyon", "onduty": ["sea", "soc", "mob"], "outputs": ["gundem/2027-01-01-standup.md", "makaleler/2027-01-01-skan-vs-sandbox-attribution.md", "IS_LISTESI.md"], "validation": "GECTI", "chain": "prev-run-read=BILGI_TABANI.md"}
+{"ts": "2027-01-01T06:04:43Z", "op": "arastirma-dongusu", "month": "2027-01", "focus": ["prg", "sea", "soc", "mob"], "outputs": ["arsiv/2027-01-arastirma.md", "data/kaynaklar.json", "docs/ARASTIRMA-TAKVIMI.md"], "validation": "GECTI", "chain": "prev=2026-12-arastirma.md"}

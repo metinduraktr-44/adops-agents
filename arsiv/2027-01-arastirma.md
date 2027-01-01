@@ -1,0 +1,53 @@
+# ARAŞTIRMA ARŞİVİ — 2027-01
+> Zaman damgası: 2027-01-01T06:04:43Z · Mod: deterministik iskelet
+> Geri okunan önceki arşiv: 2026-12-arastirma.md
+> Kural: veri uydurma yok · her bulgu URL'li · 'bulunamadı' açıkça yazılır.
+
+## Önceki arşivden taşınan bağlam
+```
+# ARAŞTIRMA ARŞİVİ — 2026-12
+> Zaman damgası: 2026-12-11T10:59:12Z · Mod: deterministik iskelet
+> Geri okunan önceki arşiv: 2026-12-arastirma.md
+> Kural: veri uydurma yok · her bulgu URL'li · 'bulunamadı' açıkça yazılır.
+
+## Önceki arşivden taşınan bağlam
+```
+# ARAŞTIRMA ARŞİVİ — 2026-12
+> Zaman damgası: 2026-12-02T05:08:59Z · Mod: deterministik iskelet
+> Geri okunan önceki arşiv: 2026-12-arastirma.md
+> Kural: veri uydurma yok · her bulgu URL'li · 'bulunamadı' açıkça yazılır.
+
+## Önceki arşivden taşınan bağlam
+```
+# ARAŞTIRMA ARŞİVİ — 2026-12
+> Zaman damgası: 2026-12-01T06:06:55Z · Mod: determ
+```
+
+## Bu ayın odak disiplinleri (rotasyon)
+### Programatik Satın Alma (prg) — durum 4/100
+- **Ari Paparo** · https://aripaparo.com/
+- **Brian O'Kelley** · https://en.wikipedia.org/wiki/Brian_O'Kelley
+- **Ratko Vidakovic** · https://adprofs.co/
+- **Tom Triscari** · https://www.adeconforum.com/speaker/tomtriscari/
+- 🚩 ARAŞTIRILACAK: +96 kişi/kaynak (makale·röportaj·proje) — API anahtarı gelince zenginleşecek.
+
+### Ücretli Arama (sea) — durum 4/100
+- **Frederick Vallaeys** · https://www.optmyzr.com/
+- **Ginny Marvin** · https://www.linkedin.com/in/ginnymarvin/
+- **Larry Kim** · https://www.linkedin.com/in/larrykim/
+- **Kirk Williams** · https://zatomarketing.com/
+- 🚩 ARAŞTIRILACAK: +96 kişi/kaynak (makale·röportaj·proje) — API anahtarı gelince zenginleşecek.
+
+### Ücretli Sosyal (soc) — durum 4/100
+- **Savannah Sanchez** · https://thesocialsavannah.com/
+- **Andrew Foxwell** · https://www.foxwelldigital.com/
+- **Dara Denney** · https://www.daradenney.com/
+- **Depesh Mandalia** · https://depeshmandalia.com/
+- 🚩 ARAŞTIRILACAK: +96 kişi/kaynak (makale·röportaj·proje) — API anahtarı gelince zenginleşecek.
+
+### Mobil UA & Uygulama (mob) — durum 3/100
+- **Eric Seufert** · https://mobiledevmemo.com/
+- **Shamanth Rao** · https://www.businessofapps.com/app-leaders/shamanth-rao/
+- **Thomas Petit** · https://mobiledevmemo.com/
+- 🚩 ARAŞTIRILACAK: +97 kişi/kaynak (makale·röportaj·proje) — API anahtarı gelince zenginleşecek.
+
