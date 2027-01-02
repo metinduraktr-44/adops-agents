@@ -1844,3 +1844,5 @@ Sistem "öğrenmesi" burada birikir. Her gecelik döngü yeni başlık ekler; bi
 
 - [2027-01-02T05:05:46Z] arastirma-dongusu: 2027-01 odak prg/sea/soc/mob; kaynaklar.json güncellendi; önceki arşiv=2027-01-arastirma.md.
 - [2027-01-02T05:05:46Z] research-loop-continue: 2027-01 arşiv-önce prev=2026-12; queues sourced=79 pending=2021; registry damga; skill canlı çağrı yok. Öğrenim: mid-cycle = oku arşiv → kuyruk damgala (pending kalır) → research_loop+registry; .docx yoksa #628 extract'e dokunma.
+
+- [2027-01-02T11:39:05Z] gunluk-operasyon: standup+makale üretildi; nöbet soc/mob/ret; konu pmax-transparency-levers.
