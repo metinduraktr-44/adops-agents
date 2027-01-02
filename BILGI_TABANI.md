@@ -1839,3 +1839,8 @@ Sistem "öğrenmesi" burada birikir. Her gecelik döngü yeni başlık ekler; bi
 - [2027-01-01T06:10:14Z] kurul: tutanak toplantilar/2027-01-01-kurul.md; açık P0=8, gelir aksiyonu=19.
 ## 2027-01-02T00:10:11Z — nightly run
 - Ran read->distill->produce->validate->stamp. Generation: off.
+
+- [2027-01-02T05:05:46Z] aylik-arastirma: arşiv 2027-01 yenilendi; prev=2026-12 ts=2026-12-02T05:08:59Z skills=132; ozel_yetenekler+prompt_bank(122×3)+K-003 kapsam. Ogrenim: aylık döngü = onceki snapshot oku → generator → damgala; 900B karakter talebi şablon+runtime expand ile karşılanır.
+
+- [2027-01-02T05:05:46Z] arastirma-dongusu: 2027-01 odak prg/sea/soc/mob; kaynaklar.json güncellendi; önceki arşiv=2027-01-arastirma.md.
+- [2027-01-02T05:05:46Z] research-loop-continue: 2027-01 arşiv-önce prev=2026-12; queues sourced=79 pending=2021; registry damga; skill canlı çağrı yok. Öğrenim: mid-cycle = oku arşiv → kuyruk damgala (pending kalır) → research_loop+registry; .docx yoksa #628 extract'e dokunma.

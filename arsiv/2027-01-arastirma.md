@@ -1,4 +1,11 @@
 # ARAŞTIRMA ARŞİVİ — 2027-01
+> Zaman damgası: 2027-01-02T05:05:46Z · Mod: deterministik iskelet
+> Geri okunan önceki arşiv: 2027-01-arastirma.md
+> Kural: veri uydurma yok · her bulgu URL'li · 'bulunamadı' açıkça yazılır.
+
+## Önceki arşivden taşınan bağlam
+```
+# ARAŞTIRMA ARŞİVİ — 2027-01
 > Zaman damgası: 2027-01-01T06:04:43Z · Mod: deterministik iskelet
 > Geri okunan önceki arşiv: 2026-12-arastirma.md
 > Kural: veri uydurma yok · her bulgu URL'li · 'bulunamadı' açıkça yazılır.
@@ -13,14 +20,7 @@
 ## Önceki arşivden taşınan bağlam
 ```
 # ARAŞTIRMA ARŞİVİ — 2026-12
-> Zaman damgası: 2026-12-02T05:08:59Z · Mod: deterministik iskelet
-> Geri okunan önceki arşiv: 2026-12-arastirma.md
-> Kural: veri uydurma yok · her bulgu URL'li · 'bulunamadı' açıkça yazılır.
-
-## Önceki arşivden taşınan bağlam
-```
-# ARAŞTIRMA ARŞİVİ — 2026-12
-> Zaman damgası: 2026-12-01T06:06:55Z · Mod: determ
+> Zaman damgası: 2026-12-02T05:08:59Z · Mod: determ
 ```
 
 ## Bu ayın odak disiplinleri (rotasyon)

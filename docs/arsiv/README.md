@@ -11,4 +11,4 @@ data/arsiv/YYYY-MM/
 ## Workflow
 `.github/workflows/aylik-arastirma.yml` → `scripts/monthly_research_refresh.py`
 
-Son üretim: 2026-12-02T05:08:59Z
+Son üretim: 2027-01-02T05:05:46Z
