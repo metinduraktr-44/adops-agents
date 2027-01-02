@@ -1204,3 +1204,4 @@
 {"ts": "2027-01-01T06:04:43Z", "op": "arastirma-dongusu", "month": "2027-01", "focus": ["prg", "sea", "soc", "mob"], "outputs": ["arsiv/2027-01-arastirma.md", "data/kaynaklar.json", "docs/ARASTIRMA-TAKVIMI.md"], "validation": "GECTI", "chain": "prev=2026-12-arastirma.md"}
 {"ts": "2027-01-01T06:10:14Z", "op": "kurul", "outputs": ["toplantilar/2027-01-01-kurul.md"], "validation": "GECTI"}
 {"ts_start":"2027-01-02T00:10:09Z","ts_end":"2027-01-02T00:10:11Z","islem":"nightly","denetim":"RUN"}
+{"ts": "2027-01-02T01:01:36Z", "op": "holding-arastirma", "day": "2027-01-02", "focus": ["adops-agents-lead", "permergrowth-lead", "vizatrack-lead"], "ulke": ["GB", "US"], "outputs": ["arsiv/holding/2027-01-02.md", "data/holding_kaynaklar.json"], "validation": "GECTI", "chain": "prev=2027-01-01.md"}
